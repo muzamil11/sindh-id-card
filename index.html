@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Service ID Card</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; background: #eef1ee; display: flex; justify-content: center; padding: 24px 14px; }
+  .card { background: #fff; max-width: 420px; width: 100%; border-radius: 14px; overflow: hidden; box-shadow: 0 6px 24px rgba(0,0,0,0.18); border: 1px solid #e2e2e2; }
+  .header { display: flex; align-items: center; gap: 12px; padding: 16px 16px 10px; background: #f7f9f7; }
+  .header img { width: 50px; height: 50px; object-fit: contain; }
+  .header .titles h1 { font-size: 16px; color: #0b5d33; font-weight: 800; }
+  .header .titles p { margin-top: 4px; font-size: 12px; color: #0b5d33; font-weight: 600; }
+  .banner { background: #0e8449; color: #fff; text-align: center; font-weight: 700; font-size: 14px; padding: 8px; letter-spacing: 1.5px; }
+  .photo-wrap { display: flex; justify-content: center; padding: 18px 0 6px; }
+  .photo-wrap img { width: 150px; height: 160px; object-fit: cover; border: 2.5px solid #0e8449; border-radius: 4px; }
+  .name { text-align: center; font-size: 19px; font-weight: 800; color: #1a1a1a; padding: 10px 10px 14px; }
+  .wave-footer { background: linear-gradient(135deg, #0e8449, #0b5d33); padding: 14px 20px 16px; color: #fff; display: flex; justify-content: space-between; gap: 10px; }
+  .sig-block { text-align: left; }
+  .sig-block .lbl { font-size: 10px; opacity: 0.9; margin-bottom: 2px; }
+  .sig-block .sig-scrawl { font-family: 'Brush Script MT', cursive; font-size: 20px; color: #fff; margin: 2px 0 4px; }
+  .sig-block .sig-name { color: #f0c419; font-weight: 700; font-size: 11px; }
+  .sig-block .sig-role { font-size: 10.5px; font-weight: 600; }
+  .sig-block .sig-school { font-size: 9.5px; opacity: 0.9; }
+  .issuing-block { text-align: right; font-size: 10.5px; }
+  .issuing-block .lbl { font-size: 10px; opacity: 0.9; margin-bottom: 4px; }
+  .issuing-block .line { font-weight: 600; }
+  .details { padding: 16px 22px 18px; border-top: 1px solid #eee; }
+  .details-title { text-align: center; font-size: 12px; font-weight: 700; color: #0b5d33; letter-spacing: 1px; margin-bottom: 10px; }
+  .row { display: flex; padding: 7px 0; border-bottom: 1px solid #eee; font-size: 13px; }
+  .row:last-child { border-bottom: none; }
+  .label { width: 44%; color: #555; font-weight: 600; }
+  .value { width: 56%; color: #111; }
+  .footer { background: #0b5d33; color: #fff; text-align: center; font-size: 10.5px; padding: 10px; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="header">
+    <img src="https://eportal.sindheducation.gov.pk/images/logo.png" alt="Logo">
+    <div class="titles"><h1>GOVERNMENT OF SINDH</h1><p>EDUCATION DEPARTMENT</p></div>
+  </div>
+  <div class="banner">SERVICE ID CARD</div>
+  <div class="photo-wrap"><img src="father_photo.jpg" alt="Photo"></div>
+  <div class="name">MUHAMMAD ALI CHANDIO</div>
+  <div class="wave-footer">
+    <div class="sig-block">
+      <div class="lbl">AUTHORITY SIGNATURE</div>
+      <div class="sig-scrawl">G. M. Jeelani</div>
+      <div class="sig-name">PIR GHULAM MOHIUDDIN SHAH JEELANI</div>
+      <div class="sig-role">CHIEF HEAD MASTER</div>
+      <div class="sig-school">GOVT. N HIMAYAT UL ISLAM BOYS<br>HIGH SCHOOL HYDERABAD</div>
+    </div>
+    <div class="issuing-block">
+      <div class="lbl">ISSUING AUTHORITY</div>
+      <div class="line">EDUCATION DEPARTMENT</div>
+      <div class="line">GOVERNMENT OF SINDH</div>
+    </div>
+  </div>
+  <div class="details">
+    <div class="details-title">SERVICE RECORD DETAILS</div>
+    <div class="row"><div class="label">Father's Name</div><div class="value">Raza Muhammad</div></div>
+    <div class="row"><div class="label">Designation</div><div class="value">High School Teacher</div></div>
+    <div class="row"><div class="label">School</div><div class="value">Government N Himayat Ul Islam Boys High School Hyderabad</div></div>
+    <div class="row"><div class="label">Under</div><div class="value">Government of Sindh Education Department</div></div>
+    <div class="row"><div class="label">Date of Birth</div><div class="value">18-04-1971</div></div>
+    <div class="row"><div class="label">Date of Appointment</div><div class="value">05-11-1990</div></div>
+    <div class="row"><div class="label">BPS</div><div class="value">19</div></div>
+    <div class="row"><div class="label">Blood Group</div><div class="value">B+</div></div>
+    <div class="row"><div class="label">Address</div><div class="value">House No 02 Channel Road, Near New Sabzi Mandi, Fazal Sun City</div></div>
+    <div class="row"><div class="label">Issue Date</div><div class="value">20-05-2026</div></div>
+  </div>
+  <div class="footer">THIS CARD IS THE PROPERTY OF GOVERNMENT OF SINDH<br>IF FOUND, PLEASE RETURN TO NEAREST EDUCATION OFFICE</div>
+</div>
+</body>
+</html>
